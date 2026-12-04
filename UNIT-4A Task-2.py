@@ -1,0 +1,12 @@
+# Demonstrate keys(), values(), items(), get(), update(), and pop()
+student = {"name": "Akhil", "age": 19, "course": "Python"} 
+print("Keys:", student.keys()) 
+print("Values:", student.values()) 
+print("Items:", student.items()) 
+print("Name using get():", student.get("name")) 
+print("Phone using get():", student.get("phone", "Not available")) 
+student.update({"age": 20, "city": "Hyderabad"}) 
+print("After update():", student) 
+removed_value = student.pop("course") 
+print("Removed course:", removed_value) 
+print("Final dictionary:", student)
